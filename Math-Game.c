@@ -291,8 +291,8 @@ void PrintGameResult()
     printf("Number of questions: %d\n", _GameInfo.NumberOfQuestions);
     printf("Question level: %s\n", GetQuestionLevel(_GameInfo.QuestionLevel));
     printf("Operation type: %s\n", GetOptype(_GameInfo.OpType));
-    printf("Number of right answers %d\n", _GameInfo.NumberOfRightAnswers);
-    printf("Number of wrong answers %d\n", _GameInfo.NumberOfWrongAnswers);
+    printf("Number of right answers: %d\n", _GameInfo.NumberOfRightAnswers);
+    printf("Number of wrong answers: %d\n", _GameInfo.NumberOfWrongAnswers);
     printf("Game Result: %s\n", isPlayerFailedOrPassed());
 
     printf("********************************\n");
